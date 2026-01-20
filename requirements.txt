@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+chromadb
+PyPDF2
+pillow
+pdf2image
+pytesseract
+pymupdf
+imagehash
+requests
